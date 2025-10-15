@@ -1,0 +1,66 @@
+/*
+ * To change this license header, choose License Headers in Project Properties.
+ * To change this template file, choose Tools | Templates
+ * and open the template in the editor.
+ */
+package Venda;
+
+/**
+ *
+ * @author Henry
+ */
+public class Venda {
+    private int codigo;
+    private boolean precodigo;
+    private String data;
+    private int cli_codigo;
+    private int fpg_codigo;
+    
+    
+    
+    
+    public int getCodigo() {
+        return codigo;
+    }
+
+    public void setCodigo(int codigo) {
+        this.codigo = codigo;
+    }
+
+    public String getData() {
+        return data;
+    }
+
+    public void setData(String data) {
+        this.data = data;
+    }
+
+    public int getCli_codigo() {
+        return cli_codigo;
+    }
+
+    public void setCli_codigo(int cli_codigo) {
+        this.cli_codigo = cli_codigo;
+    }
+
+    public int getFpg_codigo() {
+        return fpg_codigo;
+    }
+
+    public void setFpg_codigo(int fpg_codigo) {
+        this.fpg_codigo = fpg_codigo;
+    }
+
+    public boolean getPrecodigo() {
+        return precodigo;
+    }
+
+    public void setPrecodigo(boolean precodigo) {
+        this.precodigo = !precodigo;
+    }
+    
+    
+    
+    
+    
+}
